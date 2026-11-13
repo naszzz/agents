@@ -1,0 +1,19 @@
+tests/test_plugin_rime_stt.py
+  s_8253b8b1d85254::t_ba5a98996f79a4 421,428-429,431-432
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "249ea3fbb56510010bbf54222f938981f3eb3bfb",
+  "prompts": {},
+  "sessions": {
+    "s_8253b8b1d85254": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_8253b8b1d85254",
+        "model": "unknown"
+      },
+      "human_author": "naszzz <naszagorov@gmail.com>"
+    }
+  }
+}
