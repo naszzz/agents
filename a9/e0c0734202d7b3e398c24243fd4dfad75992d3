@@ -1,0 +1,27 @@
+livekit-plugins/livekit-plugins-rime/README.md
+  s_031a8f3434b645::t_f9d8e2f109f6b1 10,28,30,89-90,253,275,280,291,312-322,488,614-615
+livekit-plugins/livekit-plugins-rime/livekit/plugins/rime/realtime/realtime_model.py
+  s_031a8f3434b645::t_0d1479f92fc669 71-78,111-112,168,263,265-266,688-691,694-695,1170
+livekit-plugins/livekit-plugins-rime/pyproject.toml
+  s_031a8f3434b645::t_bce8038870bf74 27
+tests/test_plugin_rime.py
+  s_031a8f3434b645::t_d533d021df7299 4122-4156
+uv.lock
+  s_031a8f3434b645::t_7eb2d3720c1c8e 3691
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "a9e0c0734202d7b3e398c24243fd4dfad75992d3",
+  "prompts": {},
+  "sessions": {
+    "s_031a8f3434b645": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "ee44ad79-daaf-43dc-b353-16198afc9327",
+        "model": "unknown"
+      },
+      "human_author": "naszzz <naszagorov@gmail.com>"
+    }
+  }
+}
