@@ -1,0 +1,23 @@
+livekit-plugins/livekit-plugins-rime/README.md
+  s_24510a4fd1220a::t_5f8c3522ff966f 592-595
+livekit-plugins/livekit-plugins-rime/livekit/plugins/rime/realtime/realtime_model.py
+  s_24510a4fd1220a::t_06085cb4b2dec6 340-346,350-354,1110-1111,1423-1428
+tests/test_plugin_rime.py
+  s_24510a4fd1220a::t_1e3b4585bdd8e0 838-879,4417-4454
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "7b6606b7ca367cd629b389d8d3dfc5944409640d",
+  "prompts": {},
+  "sessions": {
+    "s_24510a4fd1220a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_24510a4fd1220a",
+        "model": "unknown"
+      },
+      "human_author": "naszzz <naszagorov@gmail.com>"
+    }
+  }
+}
