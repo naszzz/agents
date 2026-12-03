@@ -1,0 +1,1021 @@
+.github/workflows/publish.yml
+  s_8d996b9057a77f::t_e66c6cb3a2a7bd 286-287
+README.md
+  s_8d996b9057a77f::t_9c1e9d49048c07 393
+examples/drive_thru/database.py
+  s_8d996b9057a77f::t_4bda236ea6fba7 31-32,41-43,53-54
+examples/expressive_agent/README.md
+  s_8d996b9057a77f::t_e1d0a9377711fc 21
+examples/expressive_agent/agent.py
+  s_8d996b9057a77f::t_82da51f888d9c7 52
+examples/homepage/card-auth/README.md
+  s_8d996b9057a77f::t_92d28d2c4c6bb0 38-41
+examples/homepage/card-auth/pyproject.toml
+  s_8d996b9057a77f::t_814643604f15a3 13
+examples/homepage/card-auth/src/agent.py
+  s_8d996b9057a77f::t_c2909bdd49091a 41
+examples/homepage/card-auth/src/suggested_replies.py
+  s_8d996b9057a77f::t_eca2c0e51c90d8 83,86-91
+examples/homepage/card-auth/uv.lock
+  s_8d996b9057a77f::t_df17fbb8435e22 2,332,610,1141,1147,1149-1153
+examples/homepage/frontdesk/README.md
+  s_8d996b9057a77f::t_a84a737bf666a7 35-38
+examples/homepage/frontdesk/pyproject.toml
+  s_8d996b9057a77f::t_680952f0ae2b0b 13
+examples/homepage/frontdesk/src/agent.py
+  s_8d996b9057a77f::t_1738c263a14113 42
+examples/homepage/frontdesk/src/suggested_replies.py
+  s_8d996b9057a77f::t_78fafe5bc37eec 83,86-91
+examples/homepage/frontdesk/uv.lock
+  s_8d996b9057a77f::t_a54052c3111e36 2,579,606,1141,1147,1149-1153
+examples/homepage/livekit-expert/pyproject.toml
+  s_8d996b9057a77f::t_87e735badd3704 7
+examples/homepage/restaurant-ordering/README.md
+  s_8d996b9057a77f::t_c093c4c1fdcecd 36-39
+examples/homepage/restaurant-ordering/pyproject.toml
+  s_8d996b9057a77f::t_a186ad3aad1a99 13
+examples/homepage/restaurant-ordering/src/agent.py
+  s_8d996b9057a77f::t_e0823eaac99290 43
+examples/homepage/restaurant-ordering/src/suggested_replies.py
+  s_8d996b9057a77f::t_719cd2dbf6b394 83,86-91
+examples/homepage/restaurant-ordering/uv.lock
+  s_8d996b9057a77f::t_ada420fb91f271 2,607,1134,1140,1142-1146,2177
+examples/homepage/vehicle-service/README.md
+  s_8d996b9057a77f::t_e58eebc201ec74 39-42
+examples/homepage/vehicle-service/pyproject.toml
+  s_8d996b9057a77f::t_79c7ef382c9d76 13
+examples/homepage/vehicle-service/src/agent.py
+  s_8d996b9057a77f::t_1bce1be3033df1 43
+examples/homepage/vehicle-service/src/suggested_replies.py
+  s_8d996b9057a77f::t_2cac3b4269a528 83,86-91
+examples/homepage/vehicle-service/uv.lock
+  s_8d996b9057a77f::t_37ed6975850daa 2,607,1134,1140,1142-1146,2366
+examples/inference/agent.py
+  s_8d996b9057a77f::t_c0a566e84a97e4 24
+examples/playground.yaml
+  s_8d996b9057a77f::t_f5f29824e73378 194,200
+examples/telephony/amd.py
+  s_8d996b9057a77f::t_8eabfcb2f1f35a 7,14-17,21,23-24,26,34-39,41-48,56,62,69-75,78-80,85,88-104,116-117,121-122,127-137
+examples/telephony/amd_twilio_connector.py
+  s_8d996b9057a77f::t_909340beefa404 1-205
+examples/voice_agents/basic_agent.py
+  s_8d996b9057a77f::t_035a21041b6c68 88-94
+examples/voice_agents/otel_trace.py
+  s_8d996b9057a77f::t_d478ea4dd5b155 116
+livekit-agents/livekit/agents/__init__.py
+  s_8d996b9057a77f::t_285303aee0d95e 23-37,105,137-139,141,216,306-308,310
+livekit-agents/livekit/agents/_hosted_logs.py
+  s_8d996b9057a77f::t_65d1eca0a8ecd3 1-446
+livekit-agents/livekit/agents/_token_mode.py
+  s_8d996b9057a77f::t_5a769469ef18a9 1-24
+livekit-agents/livekit/agents/beta/tools/send_dtmf.py
+  s_8d996b9057a77f::t_e20585c7d14898 5,16,19,34-35,37
+livekit-agents/livekit/agents/beta/workflows/warm_transfer.py
+  s_8d996b9057a77f::t_b645eae60ae46c 307-317
+livekit-agents/livekit/agents/cli/watcher.py
+  s_8d996b9057a77f::t_3f32d7f3b7bbb1 10,41,52-54,59,64,70-71,81-89,98-99,107-110,118-120
+livekit-agents/livekit/agents/inference/_utils.py
+  s_8d996b9057a77f::t_251c6c47895963 14,36-39,127,135,140-141,204-231,233-242
+livekit-agents/livekit/agents/inference/avatar.py
+  s_8d996b9057a77f::t_89b6fc577ce216 18,189,198
+livekit-agents/livekit/agents/inference/decision_model.py
+  s_8d996b9057a77f::t_6c3e286f757bca 10-11,25,29,39-41,75,84-87,99-101,117,120,132-133,136-138,144-145,149,155-159,164-166
+livekit-agents/livekit/agents/inference/eot/base.py
+  s_8d996b9057a77f::t_2530a97512efd7 40-43,160-163,277-296,299-300,303,308-317
+livekit-agents/livekit/agents/inference/eot/detector.py
+  s_8d996b9057a77f::t_7d5dd2f17bff9b 11,88,90
+livekit-agents/livekit/agents/inference/interruption.py
+  s_8d996b9057a77f::t_b4b73ac3f6b61f 34,53,318,328,1084-1089,1094
+livekit-agents/livekit/agents/inference/llm.py
+  s_8d996b9057a77f::t_a993625ac0ce0b 3,44,46,326,358-365,471,483-488,490,606-612
+livekit-agents/livekit/agents/inference/responses.py
+  s_8d996b9057a77f::t_db31ca014c91f7 50,53,222,234-239,244
+livekit-agents/livekit/agents/inference/stt.py
+  s_8d996b9057a77f::t_3530a523a628b8 10,27,92,158,169,227-244,250,282,287-291,297,303,323-341,516-517,519-520,560,582,652-653,743-760,776-777,802,807,827-833,849-852,880-882,893,903,919,924,972,974-979,986,1011-1015,1028-1030,1053-1056,1132-1144,1176,1181,1195-1201,1488-1491,1498,1502,1512-1519,1523,1526-1529,1531-1532,1537,1551-1553,1558-1562,1564-1565,1811,1845-1850,1860-1861,1868-1869,1947
+livekit-agents/livekit/agents/inference/tts.py
+  s_8d996b9057a77f::t_2122bbcc57c112 7,10,24,27-28,84,91-99,109,130,133,137,140,277-282,499-519,565,584-588,617,627,673-675,847-884,908,912-918,924,926,928,930,933-934,938-959,1078,1087
+livekit-agents/livekit/agents/inference/vad.py
+  s_8d996b9057a77f::t_56e31397be9428 407-409,415-420,427,444
+livekit-agents/livekit/agents/ipc/job_proc_executor.py
+  s_8d996b9057a77f::t_63ccb1736c0b3a 13,46-47,73-74,139-142,144,154-155,180-192
+livekit-agents/livekit/agents/ipc/job_proc_lazy_main.py
+  s_8d996b9057a77f::t_3ec9959d3aeb65 20,30,33-34,38,46-47,200-295,328,338,386-388,394,416-429,474,478,492,494-502,517,598,600-604,609-611,613,615-616
+livekit-agents/livekit/agents/ipc/job_thread_executor.py
+  s_8d996b9057a77f::t_77e3f0e42634b7 54-55,86-87,271-283,297-302,327,371-375
+livekit-agents/livekit/agents/ipc/proc_pool.py
+  s_8d996b9057a77f::t_0cb5c46346b643 32-64,84-85,104,153,155,173,184-188,190,198-200,213-220,222-223,228,231,234-244,299,320
+livekit-agents/livekit/agents/ipc/proto.py
+  s_8d996b9057a77f::t_14d7e13f0649d7 265-305,320-321
+livekit-agents/livekit/agents/job.py
+  s_8d996b9057a77f::t_bdebaac4c03758 29,38,41-42,59,93,218-220,235,255,311-312,317-322,332-333,424-431,536-580,582-611,1018-1029,1033,1035,1037-1038
+livekit-agents/livekit/agents/llm/__init__.py
+  s_8d996b9057a77f::t_e189a66446e5a6 17-20,96,133,165,167
+livekit-agents/livekit/agents/llm/_provider_format/anthropic.py
+  s_8d996b9057a77f::t_fcdf6f790631b2 40-44
+livekit-agents/livekit/agents/llm/_provider_format/aws.py
+  s_8d996b9057a77f::t_a84c277270fdbd 61-65
+livekit-agents/livekit/agents/llm/_provider_format/google.py
+  s_8d996b9057a77f::t_abdfda178d4550 40-44,106-108,157-158
+livekit-agents/livekit/agents/llm/_realtime/gpt_live.py
+  s_8d996b9057a77f::t_0824f2eb4d03ad 22-25,246-247,532-534,724-726,1141-1149,1154-1163,1205-1206,1210-1211,1215-1232,1235-1236,1240,1252-1254,1258,1260-1290,1542-1543
+livekit-agents/livekit/agents/llm/_realtime/gpt_live_types.py
+  s_8d996b9057a77f::t_fcc0eb4e16ff1b 294-301,303,311
+livekit-agents/livekit/agents/llm/_realtime/openai.py
+  s_8d996b9057a77f::t_a50643a34dbddb 130-132,270,358,417,448-449,460,529-531,555,1307-1309,1335-1348,1893-1903,1988-1989,1994,2016,2034,2042,2045,2058,2232,2234-2235,2237,2249,2258,2264,2266-2268,2301,2314,2348-2350,2352-2353,2355-2357,2359,2365,2370
+livekit-agents/livekit/agents/llm/_realtime/openai_types.py
+  s_8d996b9057a77f::t_d225b18bb0603c 7-8
+livekit-agents/livekit/agents/llm/_responses_engine.py
+  s_8d996b9057a77f::t_6e1f48236d5be4 383-386,570,574,578,589-598
+livekit-agents/livekit/agents/llm/decision_fallback_adapter.py
+  s_8d996b9057a77f::t_494bde9550c5c9 1-307
+livekit-agents/livekit/agents/llm/decisions.py
+  s_8d996b9057a77f::t_bee0e3293b9505 9-11,15,23-24,64-66,203-213,244,246,248,254-255,257-259,261,266-272,283-294,301-303,305-317,319,327-329,369-384
+livekit-agents/livekit/agents/llm/delegation.py
+  s_8d996b9057a77f::t_7086a3c43e7f77 24-25,66-86,133-134
+livekit-agents/livekit/agents/llm/duplex.py
+  s_8d996b9057a77f::t_171cb555584a5b 51-53,69
+livekit-agents/livekit/agents/llm/duplex_adapter.py
+  s_8d996b9057a77f::t_e2e79f230ed4ee 275,351
+livekit-agents/livekit/agents/llm/fallback_adapter.py
+  s_8d996b9057a77f::t_3ae42c0b010d01 5,21-25,56,68-71,91,259-264,266-279
+livekit-agents/livekit/agents/llm/realtime.py
+  s_8d996b9057a77f::t_ad03662c851f2a 83-86,176
+livekit-agents/livekit/agents/llm/realtime_fallback_adapter.py
+  s_8d996b9057a77f::t_ca524adfcf03b9 52,392-393,398-400
+livekit-agents/livekit/agents/llm/tool_context.py
+  s_8d996b9057a77f::t_0be476bd3c7c80 38,63-73
+livekit-agents/livekit/agents/llm/utils.py
+  s_8d996b9057a77f::t_b2fae2a554e046 339-341
+livekit-agents/livekit/agents/stt/fallback_adapter.py
+  s_8d996b9057a77f::t_f76906e819e3e1 362-369,431
+livekit-agents/livekit/agents/stt/stt.py
+  s_8d996b9057a77f::t_34ee699eac4253 55-57,661-669
+livekit-agents/livekit/agents/telemetry/trace_types.py
+  s_8d996b9057a77f::t_c2504f1f1d4fc5 189-190
+livekit-agents/livekit/agents/telemetry/traces.py
+  s_8d996b9057a77f::t_db213c7b64e0fe 68,70,708-743,753-755,765-768,1025,1464-1473
+livekit-agents/livekit/agents/tts/fallback_adapter.py
+  s_8d996b9057a77f::t_2347f7f0cdb9c8 66
+livekit-agents/livekit/agents/version.py
+  s_8d996b9057a77f::t_e94c255ba31d41 15
+livekit-agents/livekit/agents/voice/__init__.py
+  s_8d996b9057a77f::t_9d063d3ffa3a5e 50,54
+livekit-agents/livekit/agents/voice/_turn_hooks.py
+  s_8d996b9057a77f::t_7ea069a5f7a29f 1-64
+livekit-agents/livekit/agents/voice/agent_activity.py
+  s_8d996b9057a77f::t_8faebceb1da9c9 9-10,22,65,116,127,137-139,146-149,156,165-168,203-204,215-218,372-374,416-417,1206,1219,1259-1266,1319-1320,1346,1715-1720,1787-1789,1815-1817,1937-1939,1956-1957,1977,2014,2019-2027,2034-2037,2132-2144,2151-2153,2158-2162,2164,2169,2171-2189,2507-2572,2780-2781,2932-2933,2943-2987,3062-3063,3086,3088,3091,3121-3125,3143,3146-3151,3156-3159,3162,3167-3170,3173-3174,3289-3306,3310-3311,3345,3368,3374-3376,3384-3386,3406-3407,3600-3616,3674,3756-3760,4214,4351-4353,4643,4652,4681-4683,4689,4746,4748,4760,4782-4815,4824,4838,4852,4889,4928,5055-5059,5137-5173,5176-5183,5336-5337,5361,5363,5368-5375,5379,5397-5398,5424-5425,5455-5460,5475,5512-5513,5523-5530
+livekit-agents/livekit/agents/voice/agent_session.py
+  s_8d996b9057a77f::t_57f6c6a9d67b32 6,66,70,99,185-193,549-555,795,802-809,991-993,1015-1017,1428-1433,1452,1654-1662,1664-1673,1734-1745,1747-1759,1865-1875,1882-1902,1905-1910,1921-1922,1925,1928-1931,1940,1944-1946,2044-2045,2394,2490,2498
+livekit-agents/livekit/agents/voice/amd/__init__.py
+  s_8d996b9057a77f::t_67451aed8d4edd 2-10,12-21
+livekit-agents/livekit/agents/voice/amd/_chat_context.py
+  s_8d996b9057a77f::t_ac6f0d02bdf874 1-119
+livekit-agents/livekit/agents/voice/amd/_fsm.py
+  s_8d996b9057a77f::t_d3bec98e93f751 1-80
+livekit-agents/livekit/agents/voice/amd/_inference.py
+  s_8d996b9057a77f::t_e299dd9bd4beba 1-226
+livekit-agents/livekit/agents/voice/amd/_stt.py
+  s_8d996b9057a77f::t_c361d0ddd33eeb 1-203
+livekit-agents/livekit/agents/voice/amd/detector.py
+  s_8d996b9057a77f::t_948ad527d0ae70 4-5,7-10,12,16-18,23-31,33-34,36-38,40,44-45,47-59,61-73,75-95,98-106,109-113,116-118,120-125,128-134,136-200,203-285,288,295-296,298-312,315-331,337-338,342,345,347-365,367-430,433-436,439-441,444-447,449-451,453-522,524-529,531-532,534-564,566-573,577-614,620-621,625-626,628-630,632-633,635-637,639,641-651,653-671,673-731,733-735,737-741,743-912,914,916-918,922,924-929,931-966,968-980,982-983,985-1000,1002-1006,1008-1028,1030-1031,1034-1045,1047-1073,1075-1079,1082,1084-1104,1106-1117,1119,1121-1124,1126-1196,1198-1221,1224-1249,1251,1253,1255,1257-1283,1285-1289,1291,1293,1295-1360,1362,1364-1410,1412-1418,1420-1440,1442-1460,1463,1465,1467-1468,1470-1524,1526-1535,1538-1550,1554,1556-1573
+livekit-agents/livekit/agents/voice/amd/events.py
+  s_8d996b9057a77f::t_9fda17a65ee330 1-2,4,7-11,17,20-56,63-64,67-70,79,86-95,98-129
+livekit-agents/livekit/agents/voice/audio_recognition.py
+  s_8d996b9057a77f::t_76d7b6520813cb 54,72-78,92,181,225,573-574,604-606,828,832,1077-1079,1137,1142-1145,1160,1217,1450-1454,1456,1479-1494,1499,1540-1541,1545-1549,1585-1587,1589,1596-1598,1602,1661,1973,2085-2086,2215,2323
+livekit-agents/livekit/agents/voice/endpointing.py
+  s_8d996b9057a77f::t_84e107fe6ae805 206,225-227,230
+livekit-agents/livekit/agents/voice/events.py
+  s_8d996b9057a77f::t_5d860dfb31be7f 29,333-340,344-345,347,581-589
+livekit-agents/livekit/agents/voice/generation.py
+  s_8d996b9057a77f::t_7d6d7788279402 571-576
+livekit-agents/livekit/agents/voice/remote_session.py
+  s_8d996b9057a77f::t_cec8c099ac8597 32,308,312,324-338,553-557,586-588,590,680,682-686,688-690
+livekit-agents/livekit/agents/voice/room_io/_output.py
+  s_8d996b9057a77f::t_bd25562456e4a6 1001-1005,1011-1013,1028
+livekit-agents/livekit/agents/voice/room_io/room_io.py
+  s_8d996b9057a77f::t_57830dd7514eec 306-309
+livekit-agents/livekit/agents/voice/speech_handle.py
+  s_8d996b9057a77f::t_0bc1bc1389ed0b 54-55
+livekit-agents/livekit/agents/voice/tool_executor.py
+  s_8d996b9057a77f::t_b3aa77e8fc034a 642-647
+livekit-agents/livekit/agents/voice/turn.py
+  s_8d996b9057a77f::t_c65e226ae744d3 5,20-29,87-90
+livekit-agents/livekit/agents/worker.py
+  s_8d996b9057a77f::t_ba7f2177c61773 21,42,65-67,73-76,251-255,316-323,347,365-366,420-423,469,569-574,625-627,647,685,748,753,791-792,943,967-969,1081-1085,1103-1112,1134-1135,1138-1140,1179,1182-1189,1234-1239,1246-1259,1263,1271-1284,1289-1294,1315-1335,1349-1352,1398-1403,1405,1408,1418-1523,1525-1528,1552,1614,1688-1689,1696-1700,1717-1723,1778-1780,1787-1792,1794-1803,1862-1868,1883-1888
+livekit-agents/pyproject.toml
+  s_8d996b9057a77f::t_c1b4ef21565a77 32,34,41,74-160
+livekit-plugins/livekit-plugins-aircaps/README.md
+  s_8d996b9057a77f::t_88c12dc0281451 1-64
+livekit-plugins/livekit-plugins-aircaps/livekit/plugins/aircaps/__init__.py
+  s_8d996b9057a77f::t_11ceeb18a3983c 1-46
+livekit-plugins/livekit-plugins-aircaps/livekit/plugins/aircaps/log.py
+  s_8d996b9057a77f::t_2e7d725fe5021e 1-3
+livekit-plugins/livekit-plugins-aircaps/livekit/plugins/aircaps/models.py
+  s_8d996b9057a77f::t_6542e5213d91c8 1-19
+livekit-plugins/livekit-plugins-aircaps/livekit/plugins/aircaps/stt.py
+  s_8d996b9057a77f::t_e93ba11e3b1c00 1-617
+livekit-plugins/livekit-plugins-aircaps/livekit/plugins/aircaps/version.py
+  s_8d996b9057a77f::t_407f218dabd6d3 1-15
+livekit-plugins/livekit-plugins-aircaps/pyproject.toml
+  s_8d996b9057a77f::t_a90b99717d04c7 1-41
+livekit-plugins/livekit-plugins-anam/livekit/plugins/anam/avatar.py
+  s_8d996b9057a77f::t_12529670061cca 92-93,97-101,103-105
+livekit-plugins/livekit-plugins-anam/livekit/plugins/anam/version.py
+  s_8d996b9057a77f::t_403cf316108cce 15
+livekit-plugins/livekit-plugins-anam/pyproject.toml
+  s_8d996b9057a77f::t_0a968888906eda 24
+livekit-plugins/livekit-plugins-anthropic/livekit/plugins/anthropic/llm.py
+  s_8d996b9057a77f::t_6714beaa56b50c 398-406
+livekit-plugins/livekit-plugins-anthropic/livekit/plugins/anthropic/version.py
+  s_8d996b9057a77f::t_79e74a4aee3f2e 15
+livekit-plugins/livekit-plugins-anthropic/pyproject.toml
+  s_8d996b9057a77f::t_ce1b75e55c9992 25
+livekit-plugins/livekit-plugins-assemblyai/README.md
+  s_8d996b9057a77f::t_595be76366200f 24,39,41,48-70
+livekit-plugins/livekit-plugins-assemblyai/livekit/plugins/assemblyai/stt.py
+  s_8d996b9057a77f::t_70d9749248ddfc 21,31,66,85-95,112,116,120-121,129,157-169,186,206,233-234,293-306,350-351,355-358,380-388,747-748,756-769,771,786-791,912-920
+livekit-plugins/livekit-plugins-assemblyai/livekit/plugins/assemblyai/version.py
+  s_8d996b9057a77f::t_b41ebee6df9b06 15
+livekit-plugins/livekit-plugins-assemblyai/pyproject.toml
+  s_8d996b9057a77f::t_92f676f0a9f96e 24
+livekit-plugins/livekit-plugins-asyncai/livekit/plugins/asyncai/version.py
+  s_8d996b9057a77f::t_01474a4bf1d3cd 15
+livekit-plugins/livekit-plugins-asyncai/pyproject.toml
+  s_8d996b9057a77f::t_54077eefb308d3 25
+livekit-plugins/livekit-plugins-atmee/livekit/plugins/atmee/avatar.py
+  s_8d996b9057a77f::t_cd5c2bd4e206c9 275-276,287-313
+livekit-plugins/livekit-plugins-atmee/livekit/plugins/atmee/version.py
+  s_8d996b9057a77f::t_c826cd6e5859ef 15
+livekit-plugins/livekit-plugins-atmee/pyproject.toml
+  s_8d996b9057a77f::t_ed7761eed38532 26
+livekit-plugins/livekit-plugins-avatario/livekit/plugins/avatario/avatar.py
+  s_8d996b9057a77f::t_fb68623ba34049 124-125,128-132,134-136
+livekit-plugins/livekit-plugins-avatario/livekit/plugins/avatario/version.py
+  s_8d996b9057a77f::t_41b828c2b13841 15
+livekit-plugins/livekit-plugins-avatario/pyproject.toml
+  s_8d996b9057a77f::t_a95ef6a4958864 24
+livekit-plugins/livekit-plugins-avatartalk/livekit/plugins/avatartalk/avatar.py
+  s_8d996b9057a77f::t_37fa1663878bda 61,63,78-85,88-93
+livekit-plugins/livekit-plugins-avatartalk/livekit/plugins/avatartalk/version.py
+  s_8d996b9057a77f::t_c70ee27beb2094 15
+livekit-plugins/livekit-plugins-avatartalk/pyproject.toml
+  s_8d996b9057a77f::t_ac1dcdd8aff724 26
+livekit-plugins/livekit-plugins-aws/livekit/plugins/aws/stt.py
+  s_8d996b9057a77f::t_85fc9d3b564003 337-338,431-435,437-439
+livekit-plugins/livekit-plugins-aws/livekit/plugins/aws/version.py
+  s_8d996b9057a77f::t_32c9ba938991d1 15
+livekit-plugins/livekit-plugins-aws/pyproject.toml
+  s_8d996b9057a77f::t_ca81d278eb8f40 26
+livekit-plugins/livekit-plugins-azure/livekit/plugins/azure/version.py
+  s_8d996b9057a77f::t_4b208b21c113d6 15
+livekit-plugins/livekit-plugins-azure/pyproject.toml
+  s_8d996b9057a77f::t_40615c9daa1145 25
+livekit-plugins/livekit-plugins-baseten/livekit/plugins/baseten/stt.py
+  s_8d996b9057a77f::t_cd297001ac1765 393-394
+livekit-plugins/livekit-plugins-baseten/livekit/plugins/baseten/version.py
+  s_8d996b9057a77f::t_c53bf50ed2f721 15
+livekit-plugins/livekit-plugins-baseten/pyproject.toml
+  s_8d996b9057a77f::t_46b237a852a679 26
+livekit-plugins/livekit-plugins-bey/livekit/plugins/bey/avatar.py
+  s_8d996b9057a77f::t_20125627fe845d 94-95,99-103,105-107
+livekit-plugins/livekit-plugins-bey/livekit/plugins/bey/version.py
+  s_8d996b9057a77f::t_f5fb1d4c599af8 15
+livekit-plugins/livekit-plugins-bey/pyproject.toml
+  s_8d996b9057a77f::t_19cdad5d2b686c 24
+livekit-plugins/livekit-plugins-bithuman/livekit/plugins/bithuman/avatar.py
+  s_8d996b9057a77f::t_c5c121b07fc6af 359-360,382-386,388-390
+livekit-plugins/livekit-plugins-bithuman/livekit/plugins/bithuman/version.py
+  s_8d996b9057a77f::t_0af6c9e76def25 15
+livekit-plugins/livekit-plugins-bithuman/pyproject.toml
+  s_8d996b9057a77f::t_421ebbe9f6e629 30
+livekit-plugins/livekit-plugins-bland/livekit/plugins/bland/version.py
+  s_8d996b9057a77f::t_27db07c69005aa 15
+livekit-plugins/livekit-plugins-bland/pyproject.toml
+  s_8d996b9057a77f::t_342cd06e3c1114 25
+livekit-plugins/livekit-plugins-boson-ai/livekit/plugins/boson_ai/version.py
+  s_8d996b9057a77f::t_03e292e5ab7ae9 15
+livekit-plugins/livekit-plugins-boson-ai/pyproject.toml
+  s_8d996b9057a77f::t_0b950050631850 25
+livekit-plugins/livekit-plugins-boson-avatar/livekit/plugins/boson_avatar/avatar.py
+  s_8d996b9057a77f::t_b339249cdb38fc 157-160,171,405,410-411,425-438,445
+livekit-plugins/livekit-plugins-boson-avatar/livekit/plugins/boson_avatar/version.py
+  s_8d996b9057a77f::t_fb96174047e00f 15
+livekit-plugins/livekit-plugins-boson-avatar/pyproject.toml
+  s_8d996b9057a77f::t_3f30210b66e4e0 24
+livekit-plugins/livekit-plugins-boson-avatar/tests/test_avatar.py
+  s_8d996b9057a77f::t_15bf7f80557058 19,29,39-45,160,292
+livekit-plugins/livekit-plugins-browser/livekit/plugins/browser/version.py
+  s_8d996b9057a77f::t_6433fa6e0e0991 1
+livekit-plugins/livekit-plugins-browser/pyproject.toml
+  s_8d996b9057a77f::t_712f67a1b4f8db 26
+livekit-plugins/livekit-plugins-cambai/livekit/plugins/cambai/version.py
+  s_8d996b9057a77f::t_9ebcee803b4f74 1
+livekit-plugins/livekit-plugins-cambai/pyproject.toml
+  s_8d996b9057a77f::t_3126209127fa8d 26
+livekit-plugins/livekit-plugins-cartesia/livekit/plugins/cartesia/version.py
+  s_8d996b9057a77f::t_dbb420cac39a7a 15
+livekit-plugins/livekit-plugins-cartesia/pyproject.toml
+  s_8d996b9057a77f::t_47295ea6c3c437 24
+livekit-plugins/livekit-plugins-cerebras/livekit/plugins/cerebras/version.py
+  s_8d996b9057a77f::t_2a02b57ca2d360 15
+livekit-plugins/livekit-plugins-cerebras/pyproject.toml
+  s_8d996b9057a77f::t_e9a104d71d2004 25
+livekit-plugins/livekit-plugins-clova/livekit/plugins/clova/version.py
+  s_8d996b9057a77f::t_2cfd9394f06d71 15
+livekit-plugins/livekit-plugins-clova/pyproject.toml
+  s_8d996b9057a77f::t_9fe74cebd73364 24
+livekit-plugins/livekit-plugins-deepgram/livekit/plugins/deepgram/version.py
+  s_8d996b9057a77f::t_a074eedd7d4ca7 15
+livekit-plugins/livekit-plugins-deepgram/pyproject.toml
+  s_8d996b9057a77f::t_1584997cb51c06 24
+livekit-plugins/livekit-plugins-did/livekit/plugins/did/avatar.py
+  s_8d996b9057a77f::t_293342374a3bbb 102-103,107-114
+livekit-plugins/livekit-plugins-did/livekit/plugins/did/version.py
+  s_8d996b9057a77f::t_34143df9b0b7bf 15
+livekit-plugins/livekit-plugins-did/pyproject.toml
+  s_8d996b9057a77f::t_fdd6a85e32e10e 24
+livekit-plugins/livekit-plugins-elevenlabs/README.md
+  s_8d996b9057a77f::t_a335ad13c33722 37-95
+livekit-plugins/livekit-plugins-elevenlabs/livekit/plugins/elevenlabs/__init__.py
+  s_8d996b9057a77f::t_ee5710c0f986fe 21,28
+livekit-plugins/livekit-plugins-elevenlabs/livekit/plugins/elevenlabs/_turn_detection.py
+  s_8d996b9057a77f::t_343c7c52b3afc5 1-302
+livekit-plugins/livekit-plugins-elevenlabs/livekit/plugins/elevenlabs/stt.py
+  s_8d996b9057a77f::t_73030d4f556b30 40,47,87-115,135-141,158-159,176-179,184,193-208,223,255-257,260,264,270,278,301,309-316,318,364,455,462-466,468-471,477-482,488,494,509-510,530,545,549-551,561,568-570,572-573,575-584,635-645,653,699,715,730,781-782,785,804,828,833,837,932-936,938-940,943,979-982
+livekit-plugins/livekit-plugins-elevenlabs/livekit/plugins/elevenlabs/tts.py
+  s_8d996b9057a77f::t_068bf92021820c 1437-1440
+livekit-plugins/livekit-plugins-elevenlabs/livekit/plugins/elevenlabs/version.py
+  s_8d996b9057a77f::t_96416eed7d6006 15
+livekit-plugins/livekit-plugins-elevenlabs/pyproject.toml
+  s_8d996b9057a77f::t_50fa4ff36d30b6 24
+livekit-plugins/livekit-plugins-fal/livekit/plugins/fal/version.py
+  s_8d996b9057a77f::t_9be9cf355b8a3d 15
+livekit-plugins/livekit-plugins-fal/pyproject.toml
+  s_8d996b9057a77f::t_06198692a044b0 24
+livekit-plugins/livekit-plugins-finesse/README.md
+  s_8d996b9057a77f::t_e8504aeddf7416 1-63
+livekit-plugins/livekit-plugins-finesse/livekit/plugins/finesse/__init__.py
+  s_8d996b9057a77f::t_8b5891f4f6eafa 1-44
+livekit-plugins/livekit-plugins-finesse/livekit/plugins/finesse/log.py
+  s_8d996b9057a77f::t_860b8992e9563c 1-3
+livekit-plugins/livekit-plugins-finesse/livekit/plugins/finesse/tts.py
+  s_8d996b9057a77f::t_e29cdecbd78c38 1-841
+livekit-plugins/livekit-plugins-finesse/livekit/plugins/finesse/version.py
+  s_8d996b9057a77f::t_4efa581d6f7074 1-15
+livekit-plugins/livekit-plugins-finesse/pyproject.toml
+  s_8d996b9057a77f::t_dab2682504b637 1-45
+livekit-plugins/livekit-plugins-fireworksai/livekit/plugins/fireworksai/version.py
+  s_8d996b9057a77f::t_2bd6ece9003329 15
+livekit-plugins/livekit-plugins-fireworksai/pyproject.toml
+  s_8d996b9057a77f::t_5f7248de1765a2 24
+livekit-plugins/livekit-plugins-fishaudio/livekit/plugins/fishaudio/models.py
+  s_8d996b9057a77f::t_2b9b703134ce4f 3,5
+livekit-plugins/livekit-plugins-fishaudio/livekit/plugins/fishaudio/stt.py
+  s_8d996b9057a77f::t_a27db013f9a9f9 35,117-118
+livekit-plugins/livekit-plugins-fishaudio/livekit/plugins/fishaudio/tts.py
+  s_8d996b9057a77f::t_850eeb248a2170 28,110
+livekit-plugins/livekit-plugins-fishaudio/livekit/plugins/fishaudio/version.py
+  s_8d996b9057a77f::t_1c12b368a3304f 1
+livekit-plugins/livekit-plugins-fishaudio/pyproject.toml
+  s_8d996b9057a77f::t_8a999cd6f3a5af 25
+livekit-plugins/livekit-plugins-gladia/livekit/plugins/gladia/version.py
+  s_8d996b9057a77f::t_e884931ba9465c 15
+livekit-plugins/livekit-plugins-gladia/pyproject.toml
+  s_8d996b9057a77f::t_60cd56d993f9c8 34
+livekit-plugins/livekit-plugins-gnani/README.md
+  s_8d996b9057a77f::t_23abe3d6bb1081 117-187,195,200-219,286-302,313-323,332,341,343,349,351,359-366
+livekit-plugins/livekit-plugins-gnani/livekit/plugins/gnani/models.py
+  s_8d996b9057a77f::t_ce6b7d54816b05 3-7,12-23,35,37-40,43-45,50-56,58-188,203,205-217,221
+livekit-plugins/livekit-plugins-gnani/livekit/plugins/gnani/request_id.py
+  s_8d996b9057a77f::t_c6d02a759ea6f2 1-26
+livekit-plugins/livekit-plugins-gnani/livekit/plugins/gnani/stt.py
+  s_8d996b9057a77f::t_5d6fa714a098d4 27-29,31,34,54-65,67,83-135,140,144,149-160,179-375,383-389,393-398,403-416,422-423,431-440,445-446,452-455,458,463-486,488-493,498,517-566,571,576,584,587-591,597-598,600,603-604,628-630,637-639,656,662-665,670-672,677-678,689-693,696-709,723,735-808,810-843,847-852,864-867,873,885-889,891,893-901,903-917,926-977,981-983,989,994-995,1005-1036,1038-1041,1043-1044,1046-1052,1054-1063,1070-1072,1079-1086,1088,1091-1094,1096-1097,1099-1101,1103-1112
+livekit-plugins/livekit-plugins-gnani/livekit/plugins/gnani/tts.py
+  s_8d996b9057a77f::t_1be3efa5f19723 34,47-48,53-60,66-67,70,76,95-138,142,145,163-173,184,187,200-205,226,229,238,274,279-287,289-298,301-302,329,331-332,337,340-341,346-394,629,633-634,636,733,735-736,738
+livekit-plugins/livekit-plugins-gnani/livekit/plugins/gnani/version.py
+  s_8d996b9057a77f::t_c5bde27cfd8bcf 1
+livekit-plugins/livekit-plugins-gnani/pyproject.toml
+  s_8d996b9057a77f::t_1423a593dc1c1a 35
+livekit-plugins/livekit-plugins-google/README.md
+  s_8d996b9057a77f::t_1543b391a80cf0 32
+livekit-plugins/livekit-plugins-google/livekit/plugins/google/beta/gemini_translation.py
+  s_8d996b9057a77f::t_5090557c41a24e 21-22,52,57-60,87-91,405-408,410-417
+livekit-plugins/livekit-plugins-google/livekit/plugins/google/decision_model.py
+  s_8d996b9057a77f::t_0b8e5d0da4a012 10,97-98,107
+livekit-plugins/livekit-plugins-google/livekit/plugins/google/llm.py
+  s_8d996b9057a77f::t_6910b205ac7276 22,27,73-74,353-375,382,668-671,673-682,690-692
+livekit-plugins/livekit-plugins-google/livekit/plugins/google/models.py
+  s_8d996b9057a77f::t_a1f0f3981ef5eb 210
+livekit-plugins/livekit-plugins-google/livekit/plugins/google/realtime/api_proto.py
+  s_8d996b9057a77f::t_4087ef919c947f 21
+livekit-plugins/livekit-plugins-google/livekit/plugins/google/realtime/realtime_api.py
+  s_8d996b9057a77f::t_3200999e4cac4e 68-72,88,98,107,116-128,130-131,225,301,345,347,472-474,568-571,575-582,623,918-921,1114-1118,1510
+livekit-plugins/livekit-plugins-google/livekit/plugins/google/version.py
+  s_8d996b9057a77f::t_bf16418796b190 15
+livekit-plugins/livekit-plugins-google/pyproject.toml
+  s_8d996b9057a77f::t_20249e37d8d5f0 36,39-41
+livekit-plugins/livekit-plugins-gradium/README.md
+  s_8d996b9057a77f::t_ec6fd867e3a787 19-85
+livekit-plugins/livekit-plugins-gradium/livekit/plugins/gradium/__init__.py
+  s_8d996b9057a77f::t_a5fcab3680a0e5 14,19
+livekit-plugins/livekit-plugins-gradium/livekit/plugins/gradium/stt.py
+  s_8d996b9057a77f::t_71857be963f92e 20,26,55-57,80,82-84,88-90,112-113,115,125-128,130-143,149-160,164,167,199,201,276,278,301-311,330-331,344,346-349,352-353,372-378,393-403,408-413,415-416,420-424,431,445-483,485-497,499,538-539,560-567,579,603-626,628,632-659,677
+livekit-plugins/livekit-plugins-gradium/livekit/plugins/gradium/tts.py
+  s_8d996b9057a77f::t_a33a5dbda9b525 44-46,291,425
+livekit-plugins/livekit-plugins-gradium/livekit/plugins/gradium/version.py
+  s_8d996b9057a77f::t_eb6135ebe4e159 15
+livekit-plugins/livekit-plugins-gradium/pyproject.toml
+  s_8d996b9057a77f::t_167bb6f3ba6b3f 26
+livekit-plugins/livekit-plugins-groq/livekit/plugins/groq/services.py
+  s_8d996b9057a77f::t_daa607376cc707 24,45-46
+livekit-plugins/livekit-plugins-groq/livekit/plugins/groq/version.py
+  s_8d996b9057a77f::t_748ad06715934c 15
+livekit-plugins/livekit-plugins-groq/pyproject.toml
+  s_8d996b9057a77f::t_bba69ec66540db 24
+livekit-plugins/livekit-plugins-hamming/livekit/plugins/hamming/version.py
+  s_8d996b9057a77f::t_a13fe0fab1951b 15
+livekit-plugins/livekit-plugins-hamming/pyproject.toml
+  s_8d996b9057a77f::t_6461eb51f548f0 24
+livekit-plugins/livekit-plugins-hume/README.md
+  s_8d996b9057a77f::t_da0285b24acd17 1,3,12-36
+livekit-plugins/livekit-plugins-hume/livekit/plugins/hume/__init__.py
+  s_8d996b9057a77f::t_fceff74d1f0024 15,17,24,28
+livekit-plugins/livekit-plugins-hume/livekit/plugins/hume/decision_model.py
+  s_8d996b9057a77f::t_ec370a58a9a8cd 1-316
+livekit-plugins/livekit-plugins-hume/livekit/plugins/hume/version.py
+  s_8d996b9057a77f::t_e3adadbcf765d7 15
+livekit-plugins/livekit-plugins-hume/pyproject.toml
+  s_8d996b9057a77f::t_4cb24b41c80080 8,15,27
+livekit-plugins/livekit-plugins-inworld/livekit/plugins/inworld/version.py
+  s_8d996b9057a77f::t_354523b919673e 15
+livekit-plugins/livekit-plugins-inworld/pyproject.toml
+  s_8d996b9057a77f::t_4148a0715b162c 25
+livekit-plugins/livekit-plugins-kalpa/livekit/plugins/kalpa/version.py
+  s_8d996b9057a77f::t_2d582bc726efb2 15
+livekit-plugins/livekit-plugins-kalpa/pyproject.toml
+  s_8d996b9057a77f::t_dc5ecc552adaf1 23
+livekit-plugins/livekit-plugins-keyframe/README.md
+  s_8d996b9057a77f::t_dd410f2b657f87 109
+livekit-plugins/livekit-plugins-keyframe/livekit/plugins/keyframe/avatar.py
+  s_8d996b9057a77f::t_91173bc4e08d44 116-117,123-139
+livekit-plugins/livekit-plugins-keyframe/livekit/plugins/keyframe/version.py
+  s_8d996b9057a77f::t_c87eede978d698 1
+livekit-plugins/livekit-plugins-keyframe/pyproject.toml
+  s_8d996b9057a77f::t_f7138da95fe758 24
+livekit-plugins/livekit-plugins-krisp/livekit/plugins/krisp/version.py
+  s_8d996b9057a77f::t_7bf1498f96d5f2 15
+livekit-plugins/livekit-plugins-krisp/pyproject.toml
+  s_8d996b9057a77f::t_4eac3924b43f86 37
+livekit-plugins/livekit-plugins-langchain/livekit/plugins/langchain/langgraph.py
+  s_8d996b9057a77f::t_36fbeb0aeffddc 120,176,179-184,190-201,209-223
+livekit-plugins/livekit-plugins-langchain/livekit/plugins/langchain/version.py
+  s_8d996b9057a77f::t_f2c0d92628cdae 15
+livekit-plugins/livekit-plugins-langchain/pyproject.toml
+  s_8d996b9057a77f::t_21f31d7d2f41a9 27
+livekit-plugins/livekit-plugins-lemonslice/livekit/plugins/lemonslice/avatar.py
+  s_8d996b9057a77f::t_88194855843c3d 113,115,119-120,126-130,132-134,182-183,193-199,228
+livekit-plugins/livekit-plugins-lemonslice/livekit/plugins/lemonslice/version.py
+  s_8d996b9057a77f::t_9027b72994b9ad 15
+livekit-plugins/livekit-plugins-lemonslice/pyproject.toml
+  s_8d996b9057a77f::t_affc181915dc61 25
+livekit-plugins/livekit-plugins-liveavatar/livekit/plugins/liveavatar/avatar.py
+  s_8d996b9057a77f::t_ec0ff2a97066c0 115-116,118-119,121-123,126-151
+livekit-plugins/livekit-plugins-liveavatar/livekit/plugins/liveavatar/version.py
+  s_8d996b9057a77f::t_607ee77eb75c81 15
+livekit-plugins/livekit-plugins-liveavatar/pyproject.toml
+  s_8d996b9057a77f::t_fe14e5d6505a2f 24
+livekit-plugins/livekit-plugins-lmnt/livekit/plugins/lmnt/version.py
+  s_8d996b9057a77f::t_b5d3ba3b93a9df 15
+livekit-plugins/livekit-plugins-lmnt/pyproject.toml
+  s_8d996b9057a77f::t_ccc511afdd9183 26
+livekit-plugins/livekit-plugins-lokutor/livekit/plugins/lokutor/version.py
+  s_8d996b9057a77f::t_b7a7a08453c273 15
+livekit-plugins/livekit-plugins-lokutor/pyproject.toml
+  s_8d996b9057a77f::t_755a4c021d1666 24
+livekit-plugins/livekit-plugins-meta/livekit/plugins/meta/version.py
+  s_8d996b9057a77f::t_9b3b1785c9ad7c 15
+livekit-plugins/livekit-plugins-meta/pyproject.toml
+  s_8d996b9057a77f::t_da483091207e0f 32
+livekit-plugins/livekit-plugins-microsoft-ai/livekit/plugins/microsoft_ai/decision_model.py
+  s_8d996b9057a77f::t_220e8ce63a638b 24,103-104,111
+livekit-plugins/livekit-plugins-microsoft-ai/livekit/plugins/microsoft_ai/version.py
+  s_8d996b9057a77f::t_d41d256b1fd036 17
+livekit-plugins/livekit-plugins-microsoft-ai/pyproject.toml
+  s_8d996b9057a77f::t_c523af01680c33 23
+livekit-plugins/livekit-plugins-minimal/livekit/plugins/minimal/version.py
+  s_8d996b9057a77f::t_b0fe57a748cb5b 15
+livekit-plugins/livekit-plugins-minimal/pyproject.toml
+  s_8d996b9057a77f::t_d5521817195886 24
+livekit-plugins/livekit-plugins-minimax/livekit/plugins/minimax/version.py
+  s_8d996b9057a77f::t_49909371383b55 15
+livekit-plugins/livekit-plugins-minimax/pyproject.toml
+  s_8d996b9057a77f::t_9ca0871e0e6509 25
+livekit-plugins/livekit-plugins-mistralai/livekit/plugins/mistralai/stt.py
+  s_8d996b9057a77f::t_4b2344f2d4cbaf 400
+livekit-plugins/livekit-plugins-mistralai/livekit/plugins/mistralai/version.py
+  s_8d996b9057a77f::t_69cafcd4253e04 16
+livekit-plugins/livekit-plugins-mistralai/pyproject.toml
+  s_8d996b9057a77f::t_fb53a3bf74bec7 25
+livekit-plugins/livekit-plugins-murf/livekit/plugins/murf/models.py
+  s_8d996b9057a77f::t_ff87136620fa13 32,60-61
+livekit-plugins/livekit-plugins-murf/livekit/plugins/murf/tts.py
+  s_8d996b9057a77f::t_f352be4e14ea0c 79,98-99,103,105-106,210-211
+livekit-plugins/livekit-plugins-murf/livekit/plugins/murf/version.py
+  s_8d996b9057a77f::t_6d47f7c8933053 15
+livekit-plugins/livekit-plugins-murf/pyproject.toml
+  s_8d996b9057a77f::t_a99f8681a6fea8 25
+livekit-plugins/livekit-plugins-nabrah/livekit/plugins/nabrah/version.py
+  s_8d996b9057a77f::t_32ac8851d24006 15
+livekit-plugins/livekit-plugins-nabrah/pyproject.toml
+  s_8d996b9057a77f::t_351779b54939a0 35
+livekit-plugins/livekit-plugins-neuphonic/livekit/plugins/neuphonic/tts.py
+  s_8d996b9057a77f::t_0890dd79ea1f9b 402,404-409,412,420-423,426,428-436,473
+livekit-plugins/livekit-plugins-neuphonic/livekit/plugins/neuphonic/version.py
+  s_8d996b9057a77f::t_5c7f6f3de35c50 15
+livekit-plugins/livekit-plugins-neuphonic/pyproject.toml
+  s_8d996b9057a77f::t_282d0a7c68fc88 24
+livekit-plugins/livekit-plugins-nltk/livekit/plugins/nltk/version.py
+  s_8d996b9057a77f::t_0518063be2460f 15
+livekit-plugins/livekit-plugins-nltk/pyproject.toml
+  s_8d996b9057a77f::t_a86563204265a6 23
+livekit-plugins/livekit-plugins-nvidia/livekit/plugins/nvidia/version.py
+  s_8d996b9057a77f::t_b4560d45d1e69c 15
+livekit-plugins/livekit-plugins-nvidia/pyproject.toml
+  s_8d996b9057a77f::t_b474eb0841dd4c 30,36
+livekit-plugins/livekit-plugins-openai/livekit/plugins/openai/decision_model.py
+  s_8d996b9057a77f::t_6e616c5105ca7b 8,106-107,118
+livekit-plugins/livekit-plugins-openai/livekit/plugins/openai/llm.py
+  s_8d996b9057a77f::t_b569eb1d8735fd 256,268-277,981-1035
+livekit-plugins/livekit-plugins-openai/livekit/plugins/openai/stt.py
+  s_8d996b9057a77f::t_6be7458d47521e 306,377,389-398,401,414-415,616,622-623
+livekit-plugins/livekit-plugins-openai/livekit/plugins/openai/tts.py
+  s_8d996b9057a77f::t_3c1b69fffb95a7 205,217-226
+livekit-plugins/livekit-plugins-openai/livekit/plugins/openai/version.py
+  s_8d996b9057a77f::t_82d7f733facf5f 15
+livekit-plugins/livekit-plugins-openai/pyproject.toml
+  s_8d996b9057a77f::t_da52a90e0b5483 25
+livekit-plugins/livekit-plugins-palabra/livekit/plugins/palabra/version.py
+  s_8d996b9057a77f::t_7750f6b82801ce 15
+livekit-plugins/livekit-plugins-palabra/pyproject.toml
+  s_8d996b9057a77f::t_775abb8a25f528 24
+livekit-plugins/livekit-plugins-perplexity/README.md
+  s_8d996b9057a77f::t_b7f1fb03c48043 63
+livekit-plugins/livekit-plugins-perplexity/livekit/plugins/perplexity/decision_model.py
+  s_8d996b9057a77f::t_db24e8b55c684f 25,61-65,82,129-130,142
+livekit-plugins/livekit-plugins-perplexity/livekit/plugins/perplexity/version.py
+  s_8d996b9057a77f::t_e3139f8b1d87a0 15
+livekit-plugins/livekit-plugins-perplexity/pyproject.toml
+  s_8d996b9057a77f::t_519ce08ab4e642 25
+livekit-plugins/livekit-plugins-phonic/README.md
+  s_8d996b9057a77f::t_698a027f354330 131-132,134-154
+livekit-plugins/livekit-plugins-phonic/livekit/plugins/phonic/realtime/realtime_model.py
+  s_8d996b9057a77f::t_9a1819e552386e 29-32,193-194,271-272,275,337-344,352-354,357,362,364,432-433,440-450,936-937,939-941,1091-1093,1095-1097,1218-1222,1236,1417-1418,1421-1423,1520-1522
+livekit-plugins/livekit-plugins-phonic/livekit/plugins/phonic/version.py
+  s_8d996b9057a77f::t_fc3928982814a9 15
+livekit-plugins/livekit-plugins-phonic/pyproject.toml
+  s_8d996b9057a77f::t_00498a5f48c89a 25,28
+livekit-plugins/livekit-plugins-phonic/tests/test_config_options.py
+  s_8d996b9057a77f::t_55fec5dc36df9f 1-2,4,38-90
+livekit-plugins/livekit-plugins-protoface/livekit/plugins/protoface/avatar.py
+  s_8d996b9057a77f::t_053251e37146b7 127,129,132,185,189-190,210-226,233
+livekit-plugins/livekit-plugins-protoface/livekit/plugins/protoface/version.py
+  s_8d996b9057a77f::t_42cd48c823345f 1
+livekit-plugins/livekit-plugins-protoface/pyproject.toml
+  s_8d996b9057a77f::t_715dadaf4563a1 24
+livekit-plugins/livekit-plugins-resemble/livekit/plugins/resemble/version.py
+  s_8d996b9057a77f::t_46b906d359bc1b 15
+livekit-plugins/livekit-plugins-resemble/pyproject.toml
+  s_8d996b9057a77f::t_42dc2d3bbf9b54 25
+livekit-plugins/livekit-plugins-reson8/README.md
+  s_8d996b9057a77f::t_98a45f3b56eeb1 34,52,56,58,61,64-69,78-80,83-86,89-93,104,114,118-119,147-148,157
+livekit-plugins/livekit-plugins-reson8/livekit/plugins/reson8/__init__.py
+  s_8d996b9057a77f::t_da2027ca98d2a0 26,40
+livekit-plugins/livekit-plugins-reson8/livekit/plugins/reson8/_utils.py
+  s_8d996b9057a77f::t_ff3631247fc587 45-63,71-75,107,114-117,128-136
+livekit-plugins/livekit-plugins-reson8/livekit/plugins/reson8/stt.py
+  s_8d996b9057a77f::t_ae55fa8393bca2 25,43,52,78,80,85-87,99-100,232-234,239-240,283,290-300,318,338-340,356,372-373,375,383,400,413-417,452-453,470,559-563
+livekit-plugins/livekit-plugins-reson8/livekit/plugins/reson8/version.py
+  s_8d996b9057a77f::t_5fbcabc141f0fe 15
+livekit-plugins/livekit-plugins-reson8/pyproject.toml
+  s_8d996b9057a77f::t_8b275b0aec675c 32
+livekit-plugins/livekit-plugins-respeecher/livekit/plugins/respeecher/version.py
+  s_8d996b9057a77f::t_b5ef9d7aa3935b 15
+livekit-plugins/livekit-plugins-respeecher/pyproject.toml
+  s_8d996b9057a77f::t_90de314c6ef70b 27
+livekit-plugins/livekit-plugins-rime/README.md
+  s_8d996b9057a77f::t_59ba466dac5a7a 9-10,28-30,280-281,289-290,293
+livekit-plugins/livekit-plugins-rime/livekit/plugins/rime/version.py
+  s_8d996b9057a77f::t_4b2e96f88880c9 15
+livekit-plugins/livekit-plugins-rime/pyproject.toml
+  s_8d996b9057a77f::t_61825693446273 23,27
+livekit-plugins/livekit-plugins-rtzr/README.md
+  s_8d996b9057a77f::t_7510445f7a4443 5-6,25-33,52-60
+livekit-plugins/livekit-plugins-rtzr/livekit/plugins/rtzr/rtzrapi.py
+  s_8d996b9057a77f::t_0446f562f99224 3,5,11,73,93-95,104-107,145-150,166-173,195-197,218-219,223-243,256-260,271-273,276-277
+livekit-plugins/livekit-plugins-rtzr/livekit/plugins/rtzr/stt.py
+  s_8d996b9057a77f::t_e2621e7f2d65ce 20,30,44-50,52,55-61,74-76,90,95-97,108,112-122,125,127-128,132-134,139,151,169-170,173,175-176,179-182,184-194,196-197,201-213,222-234,237-238,245-247,251-277,279-284,286,288-300,302-303,305,307-320,322-336,338,340-342,344-362,366,374-376,382,385,389,391,395,399,419,422-423,431,434-435,445,449-451,453-479
+livekit-plugins/livekit-plugins-rtzr/livekit/plugins/rtzr/version.py
+  s_8d996b9057a77f::t_0768ece32d3b2d 1
+livekit-plugins/livekit-plugins-rtzr/pyproject.toml
+  s_8d996b9057a77f::t_66c1c492a0b6a7 25
+livekit-plugins/livekit-plugins-runway/livekit/plugins/runway/avatar.py
+  s_8d996b9057a77f::t_3e3d78a8d9d7bd 115-116,121-128
+livekit-plugins/livekit-plugins-runway/livekit/plugins/runway/version.py
+  s_8d996b9057a77f::t_91146cb3af2d52 1
+livekit-plugins/livekit-plugins-runway/pyproject.toml
+  s_8d996b9057a77f::t_02cffddb9dc9a2 24
+livekit-plugins/livekit-plugins-sarvam/livekit/plugins/sarvam/_utils.py
+  s_8d996b9057a77f::t_adb0e857a8c83b 3,7,49-126
+livekit-plugins/livekit-plugins-sarvam/livekit/plugins/sarvam/llm/client.py
+  s_8d996b9057a77f::t_e3994bd2f6dd57 20,73-79,106-110,164-168,210,212-214,330-331,377-385
+livekit-plugins/livekit-plugins-sarvam/livekit/plugins/sarvam/stt.py
+  s_8d996b9057a77f::t_351e00e8a18fd7 52,57-64,281,292,322,406-407,480-488,503,526-527,545,568-570,581-603,705-711,809,825-829,838-840,909,938,976,1002-1020,1030-1036,1075-1080,1089,1153-1154,1241-1251,1265-1304,1328-1334,1355-1360,1381,1425-1426,1428,1436-1441,1443,1447,1453-1458,1486-1599,1607,1610-1618,1625-1642,1644-1646,1656,1667,1670-1683,1859-1886,1890,1896-1898,1902-1906,1928,1933,1978,1988-1992,1997-2000
+livekit-plugins/livekit-plugins-sarvam/livekit/plugins/sarvam/stt_streaming.py
+  s_8d996b9057a77f::t_3a370c91e16387 46,72-77,164,174,217-218,254,278-285,306-307,329,339-341,383,393-394,407-408,429,447-448,465-466,478-481,498,514-525,592,701-724,737,753,862-864,869,954-955,990,1001,1009,1018-1036,1046-1077,1091,1271-1279
+livekit-plugins/livekit-plugins-sarvam/livekit/plugins/sarvam/version.py
+  s_8d996b9057a77f::t_810ec443e7187d 15
+livekit-plugins/livekit-plugins-sarvam/pyproject.toml
+  s_8d996b9057a77f::t_a93ae24d4bd7b3 24
+livekit-plugins/livekit-plugins-sarvam/tests/test_speech_timing.py
+  s_8d996b9057a77f::t_02f3eab40cc2df 10,39-48
+livekit-plugins/livekit-plugins-silero/livekit/plugins/silero/vad.py
+  s_8d996b9057a77f::t_01dde7645a4d76 499-501,507-512,519,536
+livekit-plugins/livekit-plugins-silero/livekit/plugins/silero/version.py
+  s_8d996b9057a77f::t_51babe66f391bf 15
+livekit-plugins/livekit-plugins-silero/pyproject.toml
+  s_8d996b9057a77f::t_9ae31f7c0a3930 25
+livekit-plugins/livekit-plugins-silma/README.md
+  s_8d996b9057a77f::t_10637ed63d0de1 1-117
+livekit-plugins/livekit-plugins-silma/livekit/plugins/silma/__init__.py
+  s_8d996b9057a77f::t_9768e3bd5e361c 1-65
+livekit-plugins/livekit-plugins-silma/livekit/plugins/silma/_utils.py
+  s_8d996b9057a77f::t_4adad0d5c0622b 1-325
+livekit-plugins/livekit-plugins-silma/livekit/plugins/silma/log.py
+  s_8d996b9057a77f::t_86137c12540d4f 1-3
+livekit-plugins/livekit-plugins-silma/livekit/plugins/silma/models.py
+  s_8d996b9057a77f::t_f5fff62d4cde3f 1-86
+livekit-plugins/livekit-plugins-silma/livekit/plugins/silma/tts.py
+  s_8d996b9057a77f::t_d32afe51ff8335 1-674
+livekit-plugins/livekit-plugins-silma/livekit/plugins/silma/version.py
+  s_8d996b9057a77f::t_cf12192919f314 1-15
+livekit-plugins/livekit-plugins-silma/pyproject.toml
+  s_8d996b9057a77f::t_2acbf1539502a3 1-52
+livekit-plugins/livekit-plugins-simli/livekit/plugins/simli/avatar.py
+  s_8d996b9057a77f::t_73fddce1108233 192-193,197-201,203-205
+livekit-plugins/livekit-plugins-simli/livekit/plugins/simli/version.py
+  s_8d996b9057a77f::t_4ad881c8cb89e5 15
+livekit-plugins/livekit-plugins-simli/pyproject.toml
+  s_8d996b9057a77f::t_96e185230b3cbc 24
+livekit-plugins/livekit-plugins-simplismart/livekit/plugins/simplismart/version.py
+  s_8d996b9057a77f::t_c508d40c87564c 15
+livekit-plugins/livekit-plugins-simplismart/pyproject.toml
+  s_8d996b9057a77f::t_bda6eeecc675a4 24
+livekit-plugins/livekit-plugins-smallestai/livekit/plugins/smallestai/version.py
+  s_8d996b9057a77f::t_84900deef8141f 15
+livekit-plugins/livekit-plugins-smallestai/pyproject.toml
+  s_8d996b9057a77f::t_a545ca115fddd3 24
+livekit-plugins/livekit-plugins-soniox/livekit/plugins/soniox/version.py
+  s_8d996b9057a77f::t_1e51da9933fb5a 15
+livekit-plugins/livekit-plugins-soniox/pyproject.toml
+  s_8d996b9057a77f::t_fcd5abe2571cfe 33
+livekit-plugins/livekit-plugins-spatialreal-ai/README.md
+  s_8d996b9057a77f::t_80ebc8fe561b18 1-41
+livekit-plugins/livekit-plugins-spatialreal-ai/livekit/plugins/spatialreal_ai/__init__.py
+  s_8d996b9057a77f::t_bf46eb16534d21 1-35
+livekit-plugins/livekit-plugins-spatialreal-ai/livekit/plugins/spatialreal_ai/avatar.py
+  s_8d996b9057a77f::t_c183cac34e9aa5 1-1030
+livekit-plugins/livekit-plugins-spatialreal-ai/livekit/plugins/spatialreal_ai/log.py
+  s_8d996b9057a77f::t_8371fcb7e6b188 1-3
+livekit-plugins/livekit-plugins-spatialreal-ai/livekit/plugins/spatialreal_ai/resumable_queue_io.py
+  s_8d996b9057a77f::t_4bf3b05652feec 1-45
+livekit-plugins/livekit-plugins-spatialreal-ai/livekit/plugins/spatialreal_ai/version.py
+  s_8d996b9057a77f::t_f064ce2a67e5cc 1-15
+livekit-plugins/livekit-plugins-spatialreal-ai/pyproject.toml
+  s_8d996b9057a77f::t_357bbdc2316379 1-42
+livekit-plugins/livekit-plugins-spatius/livekit/plugins/spatius/avatar.py
+  s_8d996b9057a77f::t_78eaaa992e32e2 192-193,218-224,226-248
+livekit-plugins/livekit-plugins-spatius/livekit/plugins/spatius/version.py
+  s_8d996b9057a77f::t_066d846d7bbaf4 1
+livekit-plugins/livekit-plugins-spatius/pyproject.toml
+  s_8d996b9057a77f::t_62ad8ac098005c 25
+livekit-plugins/livekit-plugins-speechify/livekit/plugins/speechify/version.py
+  s_8d996b9057a77f::t_6cd24b270b72da 15
+livekit-plugins/livekit-plugins-speechify/pyproject.toml
+  s_8d996b9057a77f::t_9dfa71d8581c5d 25
+livekit-plugins/livekit-plugins-speechmatics/README.md
+  s_8d996b9057a77f::t_49988f51dfb06e 28-31
+livekit-plugins/livekit-plugins-speechmatics/livekit/plugins/speechmatics/stt.py
+  s_8d996b9057a77f::t_9364e70688c16b 97-99,206-211,263-267,276,279-284,323,384-389,456,458-460,707-711,718-720,750-760,770,972-977,981-983,985-986,1070
+livekit-plugins/livekit-plugins-speechmatics/livekit/plugins/speechmatics/version.py
+  s_8d996b9057a77f::t_dfcc6f8fce53c9 15
+livekit-plugins/livekit-plugins-speechmatics/pyproject.toml
+  s_8d996b9057a77f::t_0c5f7a77b632da 26
+livekit-plugins/livekit-plugins-spitch/livekit/plugins/spitch/version.py
+  s_8d996b9057a77f::t_319ee096dd2fb5 15
+livekit-plugins/livekit-plugins-spitch/pyproject.toml
+  s_8d996b9057a77f::t_5a5bcf72f0d50b 24
+livekit-plugins/livekit-plugins-synthesia/livekit/plugins/synthesia/avatar.py
+  s_8d996b9057a77f::t_90a6a58b1efe0b 196-202,219,417-419,438-457,463-464
+livekit-plugins/livekit-plugins-synthesia/livekit/plugins/synthesia/version.py
+  s_8d996b9057a77f::t_466ff582b79a0b 15
+livekit-plugins/livekit-plugins-synthesia/pyproject.toml
+  s_8d996b9057a77f::t_ef7460affc6084 26
+livekit-plugins/livekit-plugins-tavus/livekit/plugins/tavus/api.py
+  s_8d996b9057a77f::t_94564b89751e69 25-26,93,98,103,106-107,163-169,176,202-203
+livekit-plugins/livekit-plugins-tavus/livekit/plugins/tavus/avatar.py
+  s_8d996b9057a77f::t_a0ab80d714686c 100-101,105-109,111-113,132-146
+livekit-plugins/livekit-plugins-tavus/livekit/plugins/tavus/version.py
+  s_8d996b9057a77f::t_efb9323ad3a663 15
+livekit-plugins/livekit-plugins-tavus/pyproject.toml
+  s_8d996b9057a77f::t_62c2869f02c1e8 24
+livekit-plugins/livekit-plugins-tavus/tests/test_tavus.py
+  s_8d996b9057a77f::t_548a4283e8a6c5 8,122,129,137,142
+livekit-plugins/livekit-plugins-telnyx/livekit/plugins/telnyx/stt.py
+  s_8d996b9057a77f::t_bea3c2f1ef1373 319
+livekit-plugins/livekit-plugins-telnyx/livekit/plugins/telnyx/version.py
+  s_8d996b9057a77f::t_fb5a53c937da60 1
+livekit-plugins/livekit-plugins-telnyx/pyproject.toml
+  s_8d996b9057a77f::t_ec9f431c2b1666 25
+livekit-plugins/livekit-plugins-thunderphone/livekit/plugins/thunderphone/version.py
+  s_8d996b9057a77f::t_2506c1634cfd7f 15
+livekit-plugins/livekit-plugins-thunderphone/pyproject.toml
+  s_8d996b9057a77f::t_1aed73ab489af0 24
+livekit-plugins/livekit-plugins-trugen/livekit/plugins/trugen/avatar.py
+  s_8d996b9057a77f::t_275bb79f0a051a 101,103-104,109-113,115-117
+livekit-plugins/livekit-plugins-trugen/livekit/plugins/trugen/version.py
+  s_8d996b9057a77f::t_37a8713d539375 15
+livekit-plugins/livekit-plugins-trugen/pyproject.toml
+  s_8d996b9057a77f::t_bae63c9c277913 25
+livekit-plugins/livekit-plugins-turn-detector/livekit/plugins/turn_detector/version.py
+  s_8d996b9057a77f::t_478fa9ceedfcfc 15
+livekit-plugins/livekit-plugins-turn-detector/pyproject.toml
+  s_8d996b9057a77f::t_145cd8b1496880 24
+livekit-plugins/livekit-plugins-typesafe/livekit/plugins/typesafe/decision_model.py
+  s_8d996b9057a77f::t_b618e6cb0c5d30 9,91-92,99
+livekit-plugins/livekit-plugins-typesafe/livekit/plugins/typesafe/version.py
+  s_8d996b9057a77f::t_a0fb395c2a47a0 15
+livekit-plugins/livekit-plugins-typesafe/pyproject.toml
+  s_8d996b9057a77f::t_c1e1138a64bd82 22
+livekit-plugins/livekit-plugins-ultravox/livekit/plugins/ultravox/utils.py
+  s_8d996b9057a77f::t_a1dcaa9d555cbb 67-68
+livekit-plugins/livekit-plugins-ultravox/livekit/plugins/ultravox/version.py
+  s_8d996b9057a77f::t_ed89c25fe1ca68 15
+livekit-plugins/livekit-plugins-ultravox/pyproject.toml
+  s_8d996b9057a77f::t_615bb1de6e9d09 24
+livekit-plugins/livekit-plugins-upliftai/livekit/plugins/upliftai/tts.py
+  s_8d996b9057a77f::t_a2230406e88042 173-176
+livekit-plugins/livekit-plugins-upliftai/livekit/plugins/upliftai/version.py
+  s_8d996b9057a77f::t_bbe3d56f059efd 15
+livekit-plugins/livekit-plugins-upliftai/pyproject.toml
+  s_8d996b9057a77f::t_cce235ad2aaa27 25
+livekit-plugins/livekit-plugins-vakyam/livekit/plugins/vakyam/version.py
+  s_8d996b9057a77f::t_14440d0318dcb4 15
+livekit-plugins/livekit-plugins-vakyam/pyproject.toml
+  s_8d996b9057a77f::t_75b2f509be20c4 36
+livekit-plugins/livekit-plugins-vlmrun/livekit/plugins/vlmrun/decision_model.py
+  s_8d996b9057a77f::t_bd0a05c4dc10fe 18,23,27,101,103,105,113,116,124,126,135-136,143
+livekit-plugins/livekit-plugins-vlmrun/livekit/plugins/vlmrun/version.py
+  s_8d996b9057a77f::t_c6947af8b4ef14 15
+livekit-plugins/livekit-plugins-vlmrun/pyproject.toml
+  s_8d996b9057a77f::t_dbfb2eeb074cce 23
+livekit-plugins/livekit-plugins-xai/livekit/plugins/xai/responses/llm.py
+  s_8d996b9057a77f::t_3be185ae1b9d10 17,27,43-49
+livekit-plugins/livekit-plugins-xai/livekit/plugins/xai/stt.py
+  s_8d996b9057a77f::t_faf04c8c24a240 135-138
+livekit-plugins/livekit-plugins-xai/livekit/plugins/xai/version.py
+  s_8d996b9057a77f::t_d86a634956779c 15
+livekit-plugins/livekit-plugins-xai/pyproject.toml
+  s_8d996b9057a77f::t_9618a306f2f757 25
+livekit-plugins/livekit-plugins-zoom-ai/README.md
+  s_8d996b9057a77f::t_67f4c19ef48e48 3,8-11,28,117-239
+livekit-plugins/livekit-plugins-zoom-ai/livekit/plugins/zoom_ai/__init__.py
+  s_8d996b9057a77f::t_de72662a92e8db 20-26,29-30,32,35-45
+livekit-plugins/livekit-plugins-zoom-ai/livekit/plugins/zoom_ai/decision_model.py
+  s_8d996b9057a77f::t_121b6eb324e871 1-287
+livekit-plugins/livekit-plugins-zoom-ai/livekit/plugins/zoom_ai/realtime/__init__.py
+  s_8d996b9057a77f::t_c650d91584deef 1-17
+livekit-plugins/livekit-plugins-zoom-ai/livekit/plugins/zoom_ai/realtime/realtime_model.py
+  s_8d996b9057a77f::t_190c5a7750fcb0 1-1062
+livekit-plugins/livekit-plugins-zoom-ai/livekit/plugins/zoom_ai/stt.py
+  s_8d996b9057a77f::t_9c55f13e78f7d1 150-151,155,158
+livekit-plugins/livekit-plugins-zoom-ai/livekit/plugins/zoom_ai/tts.py
+  s_8d996b9057a77f::t_00d9c52a4d0bb4 1,15-24,30,32,37,40,45,48,50-54,56-59,62-63,65-92,97,99,103-113,117,119-121,123-124,127-136,140-141,143-151,153-155,159-160,164-165,172-179,183,185,187,190-192,196-199,203,208-209,215,217-219,221-225,227-257,259-260,262-265,267-289
+livekit-plugins/livekit-plugins-zoom-ai/livekit/plugins/zoom_ai/version.py
+  s_8d996b9057a77f::t_1073e57badfdd4 15
+livekit-plugins/livekit-plugins-zoom-ai/pyproject.toml
+  s_8d996b9057a77f::t_cbec4c5772399f 8,13,23
+pyproject.toml
+  s_8d996b9057a77f::t_0b36eafeee677d 16,38,77,86
+spec/amd.md
+  s_8d996b9057a77f::t_7e8b7b04ca4efb 1-950
+tests/fake_realtime.py
+  s_8d996b9057a77f::t_6d66f00d2ee8fd 61-62,114-115,222,228
+tests/fake_stt.py
+  s_8d996b9057a77f::t_084f413013fe1a 7,239-270
+tests/test_agent_interruptions.py
+  s_8d996b9057a77f::t_1d52c072cd1fd8 20,22,39,61-68,503,524,543,573,591,766-1013
+tests/test_agent_session.py
+  s_8d996b9057a77f::t_4701687016f3d7 22,24,46,1067-1099,1349-1499,2350-2351,2353,2599,2621-2629
+tests/test_amd.py
+  s_8d996b9057a77f::t_e7cb775002b9b1 4-6,8-11,13-14,16-18,20-31,33-54,56-75,77,79-82,87-92,96-98,101,104-111,114,117-209,212-215,218,221,223-231,234-355,357-436,439-440,442-446,448-455,458-461,463-466,468-475,478-481,483,485-486,489-519,521,523,526-738,740-747,749-751,754-830,833-867,870-879,882-888,890-892,894-895,897-899,901-906,908-910,913,916,919-957,960-961,963-986,988-989,991-992,994-997,1000-1008,1010-1018,1020-1021,1024-1025,1029-1031,1033-1040,1043,1045-1047,1050-1057,1059-1076,1079-1081,1084-1087,1090-1095,1097,1100-1113,1116-1117,1120-1122,1126-1129,1132-1144,1146-1154,1157-1158,1161-1162,1165-1168,1170,1173-1196,1198-1200,1202-1247,1249-1320,1322-1350,1352-1393,1395-1557,1559-1702,1704-1708,1711-1745,1747-1767,1769-1782,1784-1864,1868-1876,1879-1885,1888-1892,1894-2163,2165-2215,2217-2595,2598-3381,3384-3386,3388-3389,3391-3526,3529-3859,3861-3999,4002-4424,4426-5115,5117-5124,5126-5384,5387-5792,5794-6056,6058-6107,6110-6204,6206-6562,6566-6701,6704-6707,6710-6727,6729-6736,6738-6740,6742-6903,6906-6965,6967-7086,7088-7160,7162-7344,7346-7365,7367-7375,7377-7624,7626-7732,7735-7777,7779-7785,7788-7789,7791-7872,7874-7903,7905-7909,7911-8192
+tests/test_audio_recognition.py
+  s_8d996b9057a77f::t_012611fbf0a1b9 7-8,13-18,225-284,457,464-474,497-499,505,507,510-654,668
+tests/test_audio_recognition_turn_detection.py
+  s_8d996b9057a77f::t_7f5c5bb73708a2 45
+tests/test_chat_ctx.py
+  s_8d996b9057a77f::t_66f3c6709d6d3c 32-53,925-939
+tests/test_decisions.py
+  s_8d996b9057a77f::t_6b0a3dfe711fcc 5,10-11,17,69,85-86,89,243-257,318-430,484-691
+tests/test_delegation_detection.py
+  s_8d996b9057a77f::t_0d2bfed590f3b2 65-67,79-87
+tests/test_endpointing.py
+  s_8d996b9057a77f::t_652197623ff130 100-124
+tests/test_gemini_live_translation.py
+  s_8d996b9057a77f::t_2a213d5fe0acc8 10,12-14,129-152,444-520
+tests/test_google_long_decode.py
+  s_8d996b9057a77f::t_cdcfd3679e3db4 31-42,44-46,134,268,270,272,281-283,286
+tests/test_gpt_live_model.py
+  s_8d996b9057a77f::t_b1df6840d3c27a 9,19-21,25-26,37,46-47,2944-3131
+tests/test_hosted_logs.py
+  s_8d996b9057a77f::t_162408f3fa9dff 1-747
+tests/test_inference_decisions.py
+  s_8d996b9057a77f::t_0d9b7e3683f990 21,172-193,209-248
+tests/test_inference_llm.py
+  s_8d996b9057a77f::t_6361cf26ecca1c 300-334
+tests/test_inference_responses.py
+  s_8d996b9057a77f::t_972087119f67d8 251-252
+tests/test_inference_stt.py
+  s_8d996b9057a77f::t_3368a5f4e9f261 31,35,46,232,357,359,362,365,369-400,438-493,504,801,806,926-948,1358-1510
+tests/test_inference_tts.py
+  s_8d996b9057a77f::t_60077d22c0b012 314-377,524-598
+tests/test_inference_utils.py
+  s_8d996b9057a77f::t_495505781d93a0 7,18,22,230-307
+tests/test_interruption/test_transcript_gate.py
+  s_8d996b9057a77f::t_8edd8862507df2 40
+tests/test_ipc.py
+  s_8d996b9057a77f::t_2bcc63abd99202 6,9,14,16,19,21,25,30,340,420-450,476,478,542,732,751,768-783,950-1237
+tests/test_langgraph.py
+  s_8d996b9057a77f::t_e47e49c2dbfd28 262-393
+tests/test_llm_fallback.py
+  s_8d996b9057a77f::t_5596b23fff5939 301,316,325-330,334,344-352,639-652
+tests/test_microsoft_ai_decisions.py
+  s_8d996b9057a77f::t_573a7c152bd580 97-106
+tests/test_playback.py
+  s_8d996b9057a77f::t_a6ce96a2db36f9 4,22,27,824-868
+tests/test_plugin_aircaps_stt.py
+  s_8d996b9057a77f::t_beb057b74f7859 1-280
+tests/test_plugin_anam.py
+  s_8d996b9057a77f::t_f26ffcbd254e3c 5,14,22-29,61
+tests/test_plugin_anthropic_request.py
+  s_8d996b9057a77f::t_d00d72b4ea11b0 161-232
+tests/test_plugin_assemblyai_stt.py
+  s_8d996b9057a77f::t_2f921ed77a7824 5-6,223,228,231,233,239,241,558,560-562,627,629-630,637-645,1149-1150,1154-1155,1157-1159,1899-2171
+tests/test_plugin_aws_stt.py
+  s_8d996b9057a77f::t_213076fc9c0b1c 320-337
+tests/test_plugin_baseten_stt.py
+  s_8d996b9057a77f::t_942526e7b447db 20,96,105-106,135-142
+tests/test_plugin_elevenlabs_stt.py
+  s_8d996b9057a77f::t_560317a59c3f64 29,33,50,71,81-88,349-484,606,757-759,761,945-1994,2148-2174
+tests/test_plugin_elevenlabs_stt_live.py
+  s_8d996b9057a77f::t_cd6afedb34e0bc 12,20-23,44,56-61,112-209
+tests/test_plugin_elevenlabs_tts.py
+  s_8d996b9057a77f::t_7cfd00e007c1f5 794-822
+tests/test_plugin_finesse_tts.py
+  s_8d996b9057a77f::t_8fedce40a6d04f 1-807
+tests/test_plugin_fishaudio_tts.py
+  s_8d996b9057a77f::t_68144c35dda248 12-13,17,21,24
+tests/test_plugin_gnani_stt.py
+  s_8d996b9057a77f::t_602361e331b615 5-9,12,14-17,63,66,68,71,76-86,89,92-100,102-106,109,112-115,118-122,125-126,129-132,135-138,141-148,150,152,154-156,158-162,165-180,182-184,186-187,189-194,197-199,202,205,208-210,212-215,218-220,222-224,227-230,233-238,240-628,630-667,669-671,674-677,679-717,719-836,838-881,883-897,899-911,913-921,924-954,957-961,963-966,968,971-980,983-996,998-1000,1002-1003,1006-1052,1054-1056,1058,1061-1068,1070-1071,1074-1079,1081-1082,1085-1093,1095-1096,1099-1106,1108-1110,1113-1116,1118-1151,1155,1157-1170,1173-1339,1341-1342,1345-1348,1350-1427
+tests/test_plugin_gnani_tts.py
+  s_8d996b9057a77f::t_11a14011a8b764 5-9,11,13-15,20-29,39,42,44,47,52-61,64,67-76,78-83,86,89-92,95-96,101-102,105,108-113,115-116,120-121,123-127,129-140,143-150,152,154-158,161-163,166-167,170-171,174,177-179,182-184,187-189,192,195-200,203-211,214-215,218-219,222-223,226-227,230-235,238,241-243,246,249-252,254-255,258-260,262-266,268-273,276-277,280-282,285-288,290,292,295,298-302,305-307,310-317,320,323-333,336,339-345,348-350,352-353,356-363,366-370,373-625,627-639,642-645,647-648,650-651,654-655,657-658,661-665,667-668,671-685,688-690,693-698,701-704,706,708-711,714-715,717,719-721,724-738,740,742-745,748-751,753,755-757,760-762,764,766-769
+tests/test_plugin_google_decisions.py
+  s_8d996b9057a77f::t_294c5d0ade0b71 108-121
+tests/test_plugin_google_llm.py
+  s_8d996b9057a77f::t_61a01dd4e08df1 3,12,16-34,50-107,400-453
+tests/test_plugin_google_realtime.py
+  s_8d996b9057a77f::t_254b9bece8e6e9 17-21,34,42,119-169,656,734-744,1101,1141-1189,1475-1575
+tests/test_plugin_gradium.py
+  s_8d996b9057a77f::t_02378051a4937e 526-534
+tests/test_plugin_gradium_stt.py
+  s_8d996b9057a77f::t_5e626819c56c38 6,36-37,180-181,183-184,187,412,416-426,529-530,590-591,603-944,1030-1051,1097-1276
+tests/test_plugin_groq_llm.py
+  s_8d996b9057a77f::t_465d3b176a9268 1-76
+tests/test_plugin_hume_decisions.py
+  s_8d996b9057a77f::t_248a954ba77ec5 1-292
+tests/test_plugin_keyframe.py
+  s_8d996b9057a77f::t_b085d4d1cf8922 6,19,44-51,429
+tests/test_plugin_mistralai_stt.py
+  s_8d996b9057a77f::t_4c5de829b08aaa 12,187-196
+tests/test_plugin_neuphonic_tts.py
+  s_8d996b9057a77f::t_bfa6cf5484faa2 156-229
+tests/test_plugin_openai.py
+  s_8d996b9057a77f::t_75b84f228e99ad 5,8,10,14,24,441-520
+tests/test_plugin_openai_decisions.py
+  s_8d996b9057a77f::t_db6c49c14d5964 119-135
+tests/test_plugin_openai_responses.py
+  s_8d996b9057a77f::t_408b6a69cddee6 12,492-528,779-850,1097-1182
+tests/test_plugin_perplexity_decisions.py
+  s_8d996b9057a77f::t_2daa6e93ff9689 33,84,102-111,128
+tests/test_plugin_reson8_stt.py
+  s_8d996b9057a77f::t_75ab779ea22f2d 12,33,357-378,392,396,405-447,504-507,536-564,580-585
+tests/test_plugin_rtzr_stt.py
+  s_8d996b9057a77f::t_c726888fce1a02 4,14-21,23,25,34,56,63,65,67-68,72-76,80,82-86,90,94,124,128,225-470
+tests/test_plugin_sarvam_llm.py
+  s_8d996b9057a77f::t_f0725b03ee0777 104-163
+tests/test_plugin_sarvam_stt.py
+  s_8d996b9057a77f::t_945e255a7a43e8 8,11,18-24,26,42-48,252-253,262,292,316,339-340,343,347,363,366-550,553,595-1664,1683,1695,1707
+tests/test_plugin_sarvam_stt_streaming.py
+  s_8d996b9057a77f::t_fff7b2b916d7d4 7,69,1490,2020-2268
+tests/test_plugin_silma_tts.py
+  s_8d996b9057a77f::t_f7e7cccbaf2aae 1-1131
+tests/test_plugin_simli.py
+  s_8d996b9057a77f::t_eed43edc7390e8 10,20,24-31,111
+tests/test_plugin_spatialreal_ai.py
+  s_8d996b9057a77f::t_575f61844dae20 1-981
+tests/test_plugin_speechmatics_stt.py
+  s_8d996b9057a77f::t_844a53287492b0 39,48-49,163,167,169,174-182,352,355-357,365,369-374,378-379,383-384,407-465
+tests/test_plugin_synthesia.py
+  s_8d996b9057a77f::t_6dd1869e407c10 13,585-594,914-923
+tests/test_plugin_tavus.py
+  s_8d996b9057a77f::t_21a589424a0bd8 131-197
+tests/test_plugin_telnyx_stt.py
+  s_8d996b9057a77f::t_225737c3db2c79 18,111,114,140-173
+tests/test_plugin_ultravox.py
+  s_8d996b9057a77f::t_f4125643dc874d 1-73
+tests/test_plugin_upliftai_tts.py
+  s_8d996b9057a77f::t_1f1a92ddc7f265 1-9
+tests/test_plugin_vlmrun.py
+  s_8d996b9057a77f::t_6e4442a08db7ed 339-348
+tests/test_plugin_xai_responses.py
+  s_8d996b9057a77f::t_ca389a82f5deef 4,6-8,13-20,23-28,31-37
+tests/test_plugin_xai_stt.py
+  s_8d996b9057a77f::t_457f91edce6898 212-217
+tests/test_plugin_zoom_ai_decisions.py
+  s_8d996b9057a77f::t_654aefb3ff03dd 1-307
+tests/test_plugin_zoom_ai_realtime.py
+  s_8d996b9057a77f::t_132ecc927b1529 1-1367
+tests/test_plugin_zoom_ai_tts.py
+  s_8d996b9057a77f::t_7b24d491293cef 1-320
+tests/test_realtime/test_openai_realtime_model.py
+  s_8d996b9057a77f::t_76e99de81cd219 10,22,24-27,54-121,1085-1129,1159-1203,1472-1514
+tests/test_realtime/test_realtime.py
+  s_8d996b9057a77f::t_795bfbf56a2793 500
+tests/test_realtime_adaptive_interruption.py
+  s_8d996b9057a77f::t_bf1127f0ad2bf1 466
+tests/test_realtime_fallback.py
+  s_8d996b9057a77f::t_5c333a1ab5a601 4,35,440-455
+tests/test_realtime_metrics.py
+  s_8d996b9057a77f::t_b2afa021ae00fe 323,325,333,340,347-362
+tests/test_realtime_turns.py
+  s_8d996b9057a77f::t_1bce90b61312d6 489-593,597-704,841
+tests/test_recording.py
+  s_8d996b9057a77f::t_94ce0247773171 404-405,442-443,455-456,468,510-577,1932-2010
+tests/test_room_io.py
+  s_8d996b9057a77f::t_5b4696bbd21209 305-359
+tests/test_session_host.py
+  s_8d996b9057a77f::t_112c86ed5029f4 26,33,378-387,395,400,406,519-636
+tests/test_stt_fallback.py
+  s_8d996b9057a77f::t_6a311bf77d2673 483-516
+tests/test_telemetry_redaction.py
+  s_8d996b9057a77f::t_f5649471337f4e 28-36,51,304,350,1051-1122
+tests/test_token_mode_e2e.py
+  s_8d996b9057a77f::t_14ef0033a4be3a 1-80
+tests/test_tools.py
+  s_8d996b9057a77f::t_1f92866176ef52 2261,2511-2538
+tests/test_transcript_sync.py
+  s_8d996b9057a77f::t_5254ebec8cc1d2 11-12,15-21,26,337-436
+tests/test_turn_detector.py
+  s_8d996b9057a77f::t_03f91c28bb6f40 19,177-301,309,315
+tests/test_twilio_connector_warm_transfer.py
+  s_8d996b9057a77f::t_d84f744a93aa9a 438-441
+tests/test_typesafe_decisions.py
+  s_8d996b9057a77f::t_844d4e8cfc4f59 81-89
+tests/test_user_turn.py
+  s_8d996b9057a77f::t_b1e7959748a51f 19-20,26,35,115-249,1005-1041
+tests/test_vad_buffer_resize.py
+  s_8d996b9057a77f::t_cb722abda7f845 12,14-15,146-214
+tests/test_warm_transfer_turn_handling.py
+  s_8d996b9057a77f::t_c411a102242bfa 1-4,7,9,12,18-19,21,91-94,111-224
+tests/test_worker.py
+  s_8d996b9057a77f::t_8b234f9485ec58 5-6,12-13,20-21,25,27,165-259,521-523,549,551,572-1482
+tests/trace_schema.py
+  s_8d996b9057a77f::t_0524e064e26399 95,106-107
+uv.lock
+  s_8d996b9057a77f::t_27b1ec2861ee0b 32,57,99,104,2161-2163,2239-2241,2365-2367,2380-2382,2436,2446,2449,2474,2514,2519,2536,2559,2563,2574,2576,2743,2853,2859,2861-2872,2875-2877,3219-3232,3295,3306,3695,3828-3841,3890-3903,4137,4143,4145,5170,5179,5181,6452-6466
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "5c2a4fa8931bdf8d27dc5b80bcf55a47d62e978d",
+  "prompts": {},
+  "sessions": {
+    "s_8d996b9057a77f": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_8d996b9057a77f",
+        "model": "unknown"
+      },
+      "human_author": "naszzz <57818535+naszzz@users.noreply.github.com>"
+    }
+  }
+}
