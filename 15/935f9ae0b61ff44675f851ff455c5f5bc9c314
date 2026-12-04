@@ -1,0 +1,36 @@
+tests/test_plugin_rime.py
+  s_24510a4fd1220a::t_1e3b4585bdd8e0 4510-4512
+  s_c886e61c57850c::t_f33b9dabdb391c 7,15,882-889,4489-4490,4496-4502,4508-4509,4521-4523,4526-4528,4530-4551
+  s_c886e61c57850c::t_bcb3d9dd0de39f 4529,4552
+  s_c886e61c57850c::t_723342dc2420ee 4495
+  s_c886e61c57850c::t_58c743b96b78a7 4503-4507
+livekit-plugins/livekit-plugins-rime/README.md
+  s_24510a4fd1220a::t_5f8c3522ff966f 567-572
+livekit-plugins/livekit-plugins-rime/livekit/plugins/rime/realtime/realtime_model.py
+  s_c886e61c57850c::t_f50b13fa37c6a3 357-373,378-383,394-398,1105-1109,1148,1280,1310-1311,1314-1315,1317-1320,1326,1329-1330,1345-1346,1352,1355,1369,1371,1376-1377,1380,1467-1471,1550-1551,1553-1554
+  s_c886e61c57850c::t_f1b0df145cad29 14
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "15935f9ae0b61ff44675f851ff455c5f5bc9c314",
+  "prompts": {},
+  "sessions": {
+    "s_24510a4fd1220a": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_24510a4fd1220a",
+        "model": "unknown"
+      },
+      "human_author": "naszzz <naszagorov@gmail.com>"
+    },
+    "s_c886e61c57850c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "b56309b4-eff1-4045-9229-2fbd0791db08",
+        "model": "unknown"
+      },
+      "human_author": "naszzz <57818535+naszzz@users.noreply.github.com>"
+    }
+  }
+}
