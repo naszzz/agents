@@ -1,0 +1,19 @@
+livekit-plugins/livekit-plugins-rime/README.md
+  s_c886e61c57850c::t_7fb98d82f11703 281
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "36f2a9c546572e9b8d77e820f62bf70453779216",
+  "prompts": {},
+  "sessions": {
+    "s_c886e61c57850c": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "b56309b4-eff1-4045-9229-2fbd0791db08",
+        "model": "unknown"
+      },
+      "human_author": "naszzz <57818535+naszzz@users.noreply.github.com>"
+    }
+  }
+}
