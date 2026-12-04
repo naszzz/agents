@@ -1,0 +1,19 @@
+livekit-plugins/livekit-plugins-rime/README.md
+  s_a715b463c91d27::t_3fa1bef9b5f9c8 239-240
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "07a316db1ac56884b456fd8940ed6f7d5cfc1070",
+  "prompts": {},
+  "sessions": {
+    "s_a715b463c91d27": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d09d-c242-71d2-9476-127759cd2ad7",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "naszzz <naszagorov@gmail.com>"
+    }
+  }
+}
